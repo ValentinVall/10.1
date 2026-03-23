@@ -1,0 +1,59 @@
+# Gradle
+.gradle
+*.class
+*.jar
+*.war
+*.ear
+.gradle
+build/
+dist/
+
+# Android
+.buildlog
+local.properties
+*.log
+/android/build
+/android/.gradle
+/android/.idea
+/android/android.iml
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Flutter
+/flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
+.atom/
+.buildlog
+.history
+.svn/
+migrate_working_dir/
+*.code-workspace
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/libraries/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.AppleDouble
+.LSOverride
+*.swp
+.env

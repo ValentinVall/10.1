@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Define your flutter app's custom colors here.
+         The color property key to edit is 'android_accent' -->
+    <color name="flutter_background">#FFFFFF</color>
+</resources>

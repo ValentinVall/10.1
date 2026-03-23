@@ -1,0 +1,23 @@
+pluginManagement {
+    def localPropertiesFile = new File(rootDir, "local.properties")
+    def properties = new Properties()
+
+    if (localPropertiesFile.exists()) {
+        properties.load(localPropertiesFile.newInputStream())
+    }
+
+    def flutterSdkPath = properties.getProperty("flutter.sdk")
+    if (flutterSdkPath == null) {
+        flutterSdkPath = System.env.FLUTTER_SDK ?: System.getProperty("FLUTTER_SDK")
+    }
+    
+    settings.ext.flutterSdkPath = flutterSdkPath
+
+    includeBuild("${flutterSdkPath}/packages/flutter_tools/gradle")
+}
+
+plugins {
+    id "dev.flutter.flutter-gradle-plugin" version "1.0.0" apply false
+}
+
+include ":app"

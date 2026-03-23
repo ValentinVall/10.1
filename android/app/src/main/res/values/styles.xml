@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting when the OS has decided
+         to display the app. This theme determines the color of the status bar, navigation bar, and
+         other UI elements.
+
+         This Theme is only used starting on API 21 (Android 5.0.1) and above on devices where
+         NavigationBar and StatusBar can be customized.
+
+         Various elements use @color/jackson_purple from all the values/ flavors
+    -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <!-- Show a splash screen on the activity. Automatically removed when
+             Flutter draws its first frame -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Theme applied to the Flutter Demo application to follow the Material Design
+         when running on devices that support the Material Design 2 spec.
+    -->
+    <style name="NormalTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
